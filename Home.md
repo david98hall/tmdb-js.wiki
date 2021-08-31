@@ -14,6 +14,7 @@ doStuff = async function() {
    // Get movie data example
    let oceansElevenMovie = tmdb.getMovieSection().getMovie("161");
    let oceansDetails = await oceansElevenMovie.getDetailsAsync();
+   let oceansImages = await oceansElevenMovie.getImagesAsync();
    console.log("A great movie: " + json.title);
    
    // Rate movie example
@@ -37,4 +38,3 @@ doStuff = async function() {
    let searchResult4 = await searchSection.multiSearchAsync("Ocean's", 1, 2);
 }
 ```
-
