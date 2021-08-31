@@ -7,7 +7,11 @@ Here are a few examples of how to use tmdb-js:
 ```javascript
 const {TmdbClient} = require('../../../src/tmdb-js/tmdb-js');
 
-doStuff = async function() {
+doStuff = async function(authentication) {
+
+   let apiKey = authentication.apiKey;
+   let username = authentication.username;
+   let password = authentication.password;
 
    let tmdb = new TmdbClient(apiKey);
 
